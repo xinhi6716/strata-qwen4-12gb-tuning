@@ -2,6 +2,8 @@
 
 An honest, AST- and n-gram-verified engineering breakdown of running **Qwen4-35B-A3B (`UD-IQ4_XS`)** on **[Niko1221/Strata](https://github.com/Niko1221/Strata)** — from a **12 GB RTX 3080 Ti** up to a **96 GB RTX PRO 6000 Blackwell** — plus our upstream PR ([Niko1221/Strata#7936](https://github.com/Niko1221/Strata/pull/7936)) and a zero-dependency MCP sub-agent server.
 
+![Qwen4-35B-A3B Strata Dual-GPU Benchmarks](./benchmark_chart.png)
+
 ---
 
 ## Key Findings (No Hype, Verified with `ast.parse()` + 4-gram Uniqueness)
