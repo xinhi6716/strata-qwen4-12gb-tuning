@@ -2,7 +2,14 @@
 
 An honest, AST- and n-gram-verified engineering breakdown of running **Qwen4-35B-A3B (`UD-IQ4_XS`)** on **[Niko1221/Strata](https://github.com/Niko1221/Strata)** — from a **12 GB RTX 3080 Ti** up to a **96 GB RTX PRO 6000 Blackwell** — plus our upstream PR ([Niko1221/Strata#7936](https://github.com/Niko1221/Strata/pull/7936)) and a zero-dependency MCP sub-agent server.
 
+![Strata Monitor — Qwen4-35B-A3B Dual-GPU Benchmark Card](./strata_tui_card.png)
+
+<details>
+<summary>View Bar Chart Comparison (3080 Ti 12 GB vs RTX PRO 6000 Blackwell 96 GB)</summary>
+
 ![Qwen4-35B-A3B Strata Dual-GPU Benchmarks](./benchmark_chart.png)
+
+</details>
 
 ---
 
@@ -46,7 +53,7 @@ Three clean, opt-in / geometry-generalizing improvements submitted upstream:
 - `configs/config-64k-stable-peak.json`: 64K AST-verified stable peak (`RANKS=1-7`, `STRATA_MTP_DROP_TAIL=2`, 225–240 tok/s on 12 GB).
 - `mcp/strata_subagent_mcp.py`: Zero-dependency stdio MCP server exposing `strata_health`, `strata_ask`, and `strata_analyze_files` for Antigravity / Codex CLI.
 - `experimental/repack_q2_0.cpp`: Fast 16-thread C++ MSE-optimal `UD-IQ4_XS -> Q2_0` (2.25 bpw) expert repacker (included for research/ablation; 2-bit hurts MTP acceptance and quality).
-- `REDDIT_POST.md`: Summary write-up for r/LocalLLaMA.
+- `REDDIT_POST.md`: Summary write-up posted to r/LocalLLM.
 
 ## License
 MIT
