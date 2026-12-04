@@ -4,12 +4,7 @@ An honest, AST- and n-gram-verified engineering breakdown of running **Qwen4-35B
 
 ![Strata Monitor — Qwen4-35B-A3B Dual-GPU Benchmark Card](./strata_tui_card.png)
 
-<details>
-<summary>View Bar Chart Comparison (3080 Ti 12 GB vs RTX PRO 6000 Blackwell 96 GB)</summary>
-
 ![Qwen4-35B-A3B Strata Dual-GPU Benchmarks](./benchmark_chart.png)
-
-</details>
 
 ---
 
